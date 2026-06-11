@@ -1373,38 +1373,33 @@ body{
     0 0 15px rgba(255,179,217,0.9),
     0 0 30px rgba(255,179,217,0.7);
 }
-@media (max-width: 480px){
+@media (max-width: 768px){
 
-  .spotify-embed-container{
-    width: 100%;
-    padding: 6px;
-    overflow: hidden;
-  }
+    .gameboy-body,
+    .page-container{
+        width: 95vw;
+        height: auto;
+        max-width: 400px;
 
-  .spotify-embed-container iframe{
-    width: 100% !important;
-    height: 152px !important;
-    display: block;
-    border-radius: 12px;
-  }
-
-  .music-content{
-    padding: 8px;
-  }
-
-  .page-screen{
-    overflow-x: hidden;
-  }
-
-}
-@keyframes bgMove {
-    0%{
-        background-position: 0% 50%;
+        transform: scale(0.95);
+        transform-origin: center center;
     }
-    50%{
-        background-position: 100% 50%;
+
+    .page-screen{
+        height: 480px;
     }
-    100%{
-        background-position: 0% 50%;
+
+    .gameboy-screen{
+        height: 200px;
+    }
+
+    canvas{
+        max-width: 100%;
+        height: auto;
+    }
+
+    img{
+        max-width: 100%;
+        height: auto;
     }
 }
